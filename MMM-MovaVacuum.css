@@ -1,0 +1,159 @@
+.MMM-MovaVacuum .mova {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+  padding: 30px 40px 0;
+  text-align: left;
+}
+
+.MMM-MovaVacuum .mova-map {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.MMM-MovaVacuum .mova-map img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.MMM-MovaVacuum .mova-info {
+  flex: 0 0 560px;
+  line-height: 1.35;
+}
+
+.MMM-MovaVacuum .mova-title {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-dimmed);
+}
+
+.MMM-MovaVacuum .mova-status {
+  font-size: 3rem;
+  font-weight: 300;
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.MMM-MovaVacuum .mova-status.mova-active {
+  color: #7fd1ff;
+}
+
+.MMM-MovaVacuum .mova-err {
+  color: #ff6b5e;
+}
+
+.MMM-MovaVacuum .mova-warn {
+  color: #ffc04d;
+}
+
+.MMM-MovaVacuum .mova-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+}
+
+.MMM-MovaVacuum .mova-fact {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 1.25rem;
+  padding: 3px 0;
+}
+
+.MMM-MovaVacuum .mova-fact i {
+  color: var(--color-text-dimmed);
+}
+
+.MMM-MovaVacuum .mova-fact-label {
+  flex: 0 0 190px;
+}
+
+.MMM-MovaVacuum .mova-section {
+  margin: 26px 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #333;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-dimmed);
+}
+
+.MMM-MovaVacuum .mova-station {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 30px;
+}
+
+.MMM-MovaVacuum .mova-chip {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.MMM-MovaVacuum .mova-chip i {
+  color: var(--color-text-dimmed);
+}
+
+.MMM-MovaVacuum .mova-chip.mova-warn i {
+  color: inherit;
+}
+
+.MMM-MovaVacuum .mova-chip-label {
+  flex: 1 1 auto;
+}
+
+.MMM-MovaVacuum .mova-chip-value {
+  color: var(--color-text-bright);
+}
+
+.MMM-MovaVacuum .mova-chip.mova-warn .mova-chip-value {
+  color: inherit;
+}
+
+.MMM-MovaVacuum .mova-consumable {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 2px 0;
+}
+
+.MMM-MovaVacuum .mova-consumable-label {
+  flex: 0 0 260px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.MMM-MovaVacuum .mova-bar {
+  flex: 1 1 auto;
+  height: 6px;
+  border-radius: 3px;
+  background: #2a2a2a;
+  overflow: hidden;
+}
+
+.MMM-MovaVacuum .mova-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  background: #8a8a8a;
+}
+
+.MMM-MovaVacuum .mova-consumable.mova-warn .mova-bar-fill,
+.MMM-MovaVacuum .mova-consumable.mova-err .mova-bar-fill {
+  background: currentColor;
+}
+
+.MMM-MovaVacuum .mova-consumable-value {
+  flex: 0 0 60px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.MMM-MovaVacuum .mova-stale {
+  margin-top: 16px;
+}

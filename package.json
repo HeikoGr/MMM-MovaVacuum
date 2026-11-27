@@ -1,0 +1,30 @@
+{
+  "name": "mmm-movavacuum",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MagicMirror² module that shows the map and status of a Dreame/Mova robot vacuum from Home Assistant",
+  "keywords": [
+    "magicmirror",
+    "magicmirror2",
+    "magicmirror-module",
+    "home-assistant",
+    "dreame",
+    "mova",
+    "vacuum"
+  ],
+  "homepage": "https://github.com/HeikoGr/MMM-MovaVacuum#readme",
+  "bugs": {
+    "url": "https://github.com/HeikoGr/MMM-MovaVacuum/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HeikoGr/MMM-MovaVacuum.git"
+  },
+  "license": "MIT",
+  "author": "HeikoGr",
+  "type": "commonjs",
+  "main": "MMM-MovaVacuum.js",
+  "engines": {
+    "node": ">=22.22.2 <23 || >=24"
+  }
+}
